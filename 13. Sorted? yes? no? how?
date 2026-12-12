@@ -14,6 +14,7 @@ std::string is_sorted_and_how(const std::vector<int>& numbers) {
         }
     }
 
+
     if (rosnaco) return "yes, ascending";
     if (malejaco) return "yes, descending";
     return "no";
