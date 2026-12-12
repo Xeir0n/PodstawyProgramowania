@@ -2,6 +2,7 @@
 #include <cctype>
 #include <string>
 
+
 std::string driver(const std::array<std::string, 5>& data) {
     std::string nazwisko = (data[2] + "99999").substr(0, 5);
     std::string dataUrodzenia = data[3];
