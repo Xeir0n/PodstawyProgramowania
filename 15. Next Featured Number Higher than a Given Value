@@ -37,6 +37,7 @@ Liczba nextNumb(const Liczba val) {
             uzyte[cyfra] = true;
         }
 
+
         if (!powtorka) return n;
     }
     return -1;
