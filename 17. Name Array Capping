@@ -2,6 +2,7 @@
 #include <string>
 #include <vector>
 
+
 std::vector<std::string> capMe(const std::vector<std::string>& strings) {
     std::vector<std::string> wynik = strings;
 
